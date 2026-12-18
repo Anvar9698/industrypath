@@ -1,0 +1,6 @@
+{
+  "name": "IndustryPath",
+  "description": "AI-Powered Industry & Career Intelligence Platform connecting Malaysia's Data Science, Analytics & AI developments with future scenarios, occupations, skills, communities, and personal roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
